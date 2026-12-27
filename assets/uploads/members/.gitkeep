@@ -1,0 +1,5 @@
+Member profile photos are stored in this directory.
+
+Upload format: {member_id}.jpg or {member_id}.png
+
+This directory must be writable by the web server.
